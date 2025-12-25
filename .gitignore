@@ -1,0 +1,32 @@
+# Compiled Java classes
+*.class
+out/
+bin/
+build/
+
+# JAR artifacts (keep libs/ folder but ignore built JARs at root)
+*.jar
+!libs/*.jar
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse/
+.classpath
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Database credentials (NEVER commit this file)
+config/db.properties
+
+# IntelliJ / NetBeans logs
+*.log
